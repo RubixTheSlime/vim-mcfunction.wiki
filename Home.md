@@ -1,7 +1,7 @@
 Welcome to the vim-mcfunction wiki!
 This plugin for vim is still in development, but things are definitely starting to calm down.
 
-![vim-mcfunction sample](https://previews.dropbox.com/p/thumb/AA3RyMmbsZ7-tSHvHpV23BAb8BBmUixWnmDMxghA_hEh7mN7gszR8jYHbc5mWvfse6sLSfrM2_ON4kb2V_EPgv5-38Srg2xZyaJHvxv4sJ_XZmv0sJthaG4FVVD_VOulaxN31H6bFAshtE0jPflWWErLSRxFLErWpkVVMRRPB3b2e87TCpUR62e3h_TnKns72akv0fhZt_-RfAF6GojNa-G6BiOKimXGxeq1Irc5-Y9HnU9epr6VZU6maZ2U3wdIKqLC2BZGebMYySic9Miw7vXHyVijYUNyT9YGcV5-1cXGEIDl1HBz2tu_oRRTeXTxPsCS4SJsUOb9DqC-CC4RocqG9WZaDkb9S6TBbcXDBiGKOg/p.png?fv_content=true&size_mode=5)
+![vim-mcfunction sample](vim-mcfunction2.png)
 
 Here's some exciting features that will hopefully be added:
 - Tab auto-complete
