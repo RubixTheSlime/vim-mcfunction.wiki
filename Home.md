@@ -1,6 +1,7 @@
 Welcome to the vim-mcfunction wiki!
 This plugin for vim is still in development, but things are definitely starting to calm down.
 
+To give you an idea as to how powerful this plugin is, here's a sample of the syntax highlighting in action
 ![vim-mcfunction sample](vim-mcfunction2.png)
 
 Here's some exciting features that will hopefully be added:
